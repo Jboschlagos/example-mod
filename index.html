@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Laboratorio DOM - Selección e inyección</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 id="main-title">Laboratorio DOM</h1>
+      <p class="subtitle">
+        Practiquemos cómo seleccionar e inyectar contenido en el DOM 🧪
+      </p>
+    </header>
+
+    <main class="container">
+      <!-- Sección Cards -->
+      <section class="section">
+        <h2>1. Cards de ejemplo</h2>
+        <p>Estas cards se usarán para practicar la selección y modificación.</p>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3 class="card__title">Card 1</h3>
+            <p class="card__text">Soy la primera card.</p>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Card 2</h3>
+            <p class="card__text">Soy la segunda card.</p>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Card 3</h3>
+            <p class="card__text">Soy la tercera card.</p>
+          </article>
+        </div>
+
+        <div class="actions">
+          <button id="btn-resaltar-primera">Resaltar primera card</button>
+          <button id="btn-bordear-todas">Bordear todas las cards</button>
+        </div>
+      </section>
+
+      <!-- Zona dinámica -->
+      <section class="section">
+        <h2>2. Zona dinámica: textContent vs innerHTML</h2>
+        <p>
+          Aquí veremos la diferencia entre
+          <code>textContent</code> e <code>innerHTML</code>.
+        </p>
+
+        <div id="mensaje" class="mensaje-box">
+          Haz click en un botón para cambiar este texto.
+        </div>
+
+        <div class="actions">
+          <button id="btn-textContent">Usar textContent</button>
+          <button id="btn-innerHTML">Usar innerHTML</button>
+        </div>
+      </section>
+
+      <!-- Lista de tareas -->
+      <section class="section">
+        <h2>3. Lista de tareas dinámica</h2>
+        <p>
+          Escribe una tarea y agrégala a la lista. Aquí usamos
+          <code>createElement</code> y <code>appendChild</code>.
+        </p>
+
+        <div class="todo-form">
+          <input
+            type="text"
+            id="input-tarea"
+            placeholder="Escribe una tarea..."
+          />
+          <button id="btn-agregar-tarea">Agregar tarea</button>
+        </div>
+
+        <ul id="lista" class="todo-list">
+          <!-- Se llenará dinámicamente -->
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <small>Hecho para practicar DOM con JavaScript 💚</small>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+  </body>
+</html>
